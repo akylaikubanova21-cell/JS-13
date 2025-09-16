@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header class='w-[800px] m-auto flex'>
+      <img src="./img/Tom-Ford-logo.png" alt="" class='w-[100px] m-[20px] cursor-pointer'>
+      <button class='flex mt-[35px] cursor-pointer hover:text-red-700'>♡<div id="count"></div></button>
+    </header>
+
+    <div class="w-[800px] m-auto">
+     
+
+      <h1 class="font-bold text-[32px]">Все пользователи</h1>
+      <div id="users" class="flex justifu-between flex-wrap gap-2"></div>
+    </div>
+    <div class="w-[800px] m-auto">
+      <h2 class="font-bold text-[32px]">Избранные пользователи</h2>
+      <div id="favorites" class="flex justifu-between flex-wrap gap-2"></div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
